@@ -263,3 +263,16 @@ details summary { cursor: pointer; font-size: .88em; font-weight: 600; }
   --bub-ai: #3a2e26; --bub-ai-line: #6b5340; --bub-me: #4a2b36; --bub-me-line: #8a4f63; --unread: #d6b79c; --bar-pill: rgba(36, 27, 29, .94); } }
 .msg.me { padding-right: 8px; }
 .msg.ai .col { margin-left: 4px; }
+
+/* ==== 카톡 핑크 테마 느낌 + 흐릿한 딸기 배경 ==== */
+:root { --bub-ai: #ffffff; --bub-ai-line: #f3c2d1; --bub-me: #ffffff; --bub-me-line: #f3c2d1; --unread: #555; --bar-pill: rgba(255,255,255,.95);
+  --chat-bg: #fbe1e9; --chat-dot: rgba(255,255,255,.85); --chat-grad: linear-gradient(180deg, #fde8ee 0%, #fbdfe8 50%, #f9d9e4 100%); }
+#tabChat { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='2.6'/%3E%3C/filter%3E%3Cg filter='url(%23b)'%3E%3Cpath fill='white' fill-opacity='.9' d='M50 92C22 80 12 52 22 36c8-12 20-12 28-6 8-6 20-6 28 6 10 16 0 44-28 56z'/%3E%3Cpath fill='white' fill-opacity='.9' d='M50 30c-6-10-16-12-24-8 8 2 14 6 16 12zM50 30c6-10 16-12 24-8-8 2-14 6-16 12zM50 30c-2-10 0-18 4-22-1 8-1 15 0 22z'/%3E%3C/g%3E%3Cg fill='%23f6c3d2' fill-opacity='.7'%3E%3Cellipse cx='38' cy='48' rx='2' ry='3'/%3E%3Cellipse cx='54' cy='44' rx='2' ry='3'/%3E%3Cellipse cx='64' cy='56' rx='2' ry='3'/%3E%3Cellipse cx='44' cy='62' rx='2' ry='3'/%3E%3Cellipse cx='56' cy='70' rx='2' ry='3'/%3E%3C/g%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='2'/%3E%3C/filter%3E%3Cg filter='url(%23b)'%3E%3Cpath fill='%23f4a9bf' fill-opacity='.55' d='M50 92C22 80 12 52 22 36c8-12 20-12 28-6 8-6 20-6 28 6 10 16 0 44-28 56z'/%3E%3Cpath fill='%23b9d89a' fill-opacity='.55' d='M50 30c-6-10-16-12-24-8 8 2 14 6 16 12zM50 30c6-10 16-12 24-8-8 2-14 6-16 12zM50 30c-2-10 0-18 4-22-1 8-1 15 0 22z'/%3E%3C/g%3E%3Cg fill='white' fill-opacity='.7'%3E%3Cellipse cx='38' cy='48' rx='2' ry='3'/%3E%3Cellipse cx='54' cy='44' rx='2' ry='3'/%3E%3Cellipse cx='64' cy='56' rx='2' ry='3'/%3E%3Cellipse cx='44' cy='62' rx='2' ry='3'/%3E%3Cellipse cx='56' cy='70' rx='2' ry='3'/%3E%3C/g%3E%3C/svg%3E"), radial-gradient(var(--chat-dot) 1.8px, transparent 2px), radial-gradient(circle at 50% 45%, rgba(255,255,255,.55), transparent 60%), var(--chat-grad);
+  background-size: 200px 200px, 150px 150px, 30px 30px, 100% 100%, 100% 100%; background-position: -30px 40px, right -20px bottom 140px, 0 0, 0 0, 0 0; background-repeat: no-repeat, no-repeat, repeat, no-repeat, no-repeat; }
+.bub, .name, .meta, .day span, .row-in textarea { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif !important; letter-spacing: 0 !important; }
+.bub { color: #2b2b2b !important; font-size: 16px; padding: 10px 17px; border-width: 2.5px; border-radius: 26px; }
+.msg.me .bub { color: #2b2b2b !important; }
+.name { color: #444; font-size: .82em; margin-left: 2px; }
+.day span::before, .day span::after { content: none; }
+.day span { background: rgba(0,0,0,.08); border: 0; color: #444; letter-spacing: 0; }
+.meta { color: #666; }
