@@ -279,9 +279,12 @@ details summary { cursor: pointer; font-size: .88em; font-weight: 600; }
 
 /* ==== 말풍선 촘촘하게 (진짜 카톡 크기) ==== */
 .bub { font-size: 15px; padding: 6px 12px; line-height: 1.35; border-width: 2px; border-radius: 18px; }
-.bub::before { width: 8px; height: 8px; top: 7px; border-width: 2px; }
-.msg.ai .bub::before { left: -5px; } .msg.me .bub::before { right: -5px; }
+.bub::before { width: 10px; height: 10px; top: 7px; border-width: 2px; }
+.msg.ai .bub::before { left: -6px; } .msg.me .bub::before { right: -6px; }
 .msg { margin-top: 4px; } .msg.first { margin-top: 10px; }
 .name { margin: 0 0 3px 2px; font-size: .78em; }
 #list .av:not(.blank) { width: 34px; height: 34px; } .av.blank { width: 34px; }
 .col { max-width: 74%; }
+
+/* ==== 꼬리는 묶음의 첫 말풍선에만 (이어지는 건 그냥 동글) ==== */
+.msg:not(.first) .bub::before { display: none; }
