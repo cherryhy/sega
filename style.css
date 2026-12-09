@@ -229,3 +229,37 @@ details summary { cursor: pointer; font-size: .88em; font-weight: 600; }
 .lcard b { font-family: "Gowun Batang", serif; color: var(--name); }
 .sec > h3 { font-size: .78em; letter-spacing: 3px; color: var(--chip-text); }
 .note { border: 1.5px solid var(--line); border-left: 4px solid #d9a8bb; }
+
+/* ==== 카톡 핑크 테마풍 말풍선 (테두리 + 꼬리 + 동그란 프사 + 떠 있는 입력창) ==== */
+#tabChat { background-color: var(--chat-bg); background-image: radial-gradient(var(--chat-dot) 1.6px, transparent 1.8px), var(--chat-grad); background-size: 26px 26px, 100% 100%; }
+.av { border-radius: 50%; }
+.who .av { border-radius: 50%; }
+.msg { margin-top: 6px; }
+.msg.first { margin-top: 14px; }
+.col { max-width: 70%; }
+.name { margin: 0 0 6px 4px; }
+.bub { position: relative; background: var(--bub-ai); color: var(--ai-text); border: 2.5px solid var(--bub-ai-line); border-radius: 22px; padding: 9px 15px; line-height: 1.5; box-shadow: none; }
+.msg.me .bub { background: var(--bub-me); color: var(--me-text); border-color: var(--bub-me-line); border-radius: 22px; }
+.msg.ai.first .bub.top, .msg.me.first .bub.top { border-radius: 22px; }
+/* 꼬리 */
+.bub::before { content: ""; position: absolute; top: 10px; width: 11px; height: 11px; background: var(--bub-ai); border: 2.5px solid var(--bub-ai-line); transform: rotate(45deg); }
+.msg.ai .bub::before { left: -7px; border-top: 0; border-right: 0; border-radius: 0 0 0 3px; }
+.msg.me .bub::before { right: -7px; left: auto; background: var(--bub-me); border-color: var(--bub-me-line); border-bottom: 0; border-left: 0; border-radius: 0 3px 0 0; }
+.stack .bub::before { display: none; }
+.typing .bub { padding: 13px 15px; }
+.meta { font-size: .68em; gap: 1px; }
+.unread { color: var(--unread); font-weight: 600; font-size: 1.08em; }
+/* 떠 있는 입력창 */
+.composer { background: transparent; border-top: 0; padding: 6px 12px 10px; margin-top: -4px; }
+#tabChat .composer { background: transparent; }
+.row-in { background: var(--bar-pill); border: 1.5px solid var(--bub-ai-line); border-radius: 32px; padding: 5px; box-shadow: 0 4px 16px rgba(0, 0, 0, .08); align-items: center; }
+.row-in textarea { background: transparent; border: 0 !important; padding: 8px 6px; }
+.plus { width: 40px; height: 40px; border-radius: 50%; background: var(--bub-ai); border: 1.5px solid var(--bub-ai-line); color: var(--text); font-size: 1.3em; display: grid; place-items: center; }
+.send { width: 40px; height: 40px; }
+.attach { margin: 0 8px 8px; }
+:root { --chat-bg: #fff3f3; --chat-dot: rgba(255, 255, 255, .8); --chat-grad: linear-gradient(180deg, #fff8f3 0%, #fff1f3 30%, #fff1f4 70%, #fde9ef 100%);
+  --bub-ai: #f5ebe1; --bub-ai-line: #d9b9a0; --bub-me: #ffe3ec; --bub-me-line: #f2b3c5; --unread: #a9805c; --bar-pill: rgba(255, 250, 251, .94); }
+@media (prefers-color-scheme: dark) { :root { --chat-bg: #221a1c; --chat-dot: rgba(227, 179, 192, .1); --chat-grad: linear-gradient(180deg, #231b1b, #261b20);
+  --bub-ai: #3a2e26; --bub-ai-line: #6b5340; --bub-me: #4a2b36; --bub-me-line: #8a4f63; --unread: #d6b79c; --bar-pill: rgba(36, 27, 29, .94); } }
+.msg.me { padding-right: 8px; }
+.msg.ai .col { margin-left: 4px; }
