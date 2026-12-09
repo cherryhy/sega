@@ -1,20 +1,22 @@
-/* 체리 핑크 · 다크 모드는 기기 설정 따라감 */
+/* 세가 · 캔디 테마 (참고: 세라픽스 HTML) · 다크 모드는 기기 설정 따라감 */
 :root {
-  --bg: #fde7ef; --bar: #fde7ef; --bar-text: #4a1d2e;
-  --me: #ff8db4; --me-text: #3a0f20; --ai: #ffffff; --ai-text: #2b1a20;
-  --sub: #a0667c; --panel: #ffffff; --text: #2b1a20; --line: #f6dbe5; --field: #fff3f7;
-  --accent: #ff6f9f; --accent-text: #ffffff; --chip: rgba(255, 111, 159, .16); --chip-text: #9b3f62;
-  --card: #fff5f8; --paper: #fff8fa; --paper-line: #f8dce6; --paper-text: #4a2a35;
-  --danger: #ff3b30; --tabs: #ffffff;
-  --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --bg: #fff4f3; --bar: #fff8f3; --bar-text: #6b4f3f;
+  --me: #ffe3ec; --me-text: #c8657f; --ai: #f5ebe1; --ai-text: #8a6446;
+  --sub: #b9978a; --panel: #fffafb; --text: #5b4a44; --line: #f0d6df; --field: #fdf0f4;
+  --accent: #c99aab; --accent-text: #ffffff; --chip: #f7ecf0; --chip-text: #b77f94;
+  --card: #fdf0f4; --paper: #fffafb; --paper-line: #f0d6df; --paper-text: #5b4a44;
+  --danger: #e0607e; --tabs: #fffafb;
+  --me-line: #f2b3c5; --ai-line: #d9b9a0; --name: #a9805c; --heart: #e88aa5;
+  --font: "Gowun Dodum", -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1f1418; --bar: #1f1418; --bar-text: #f7e3ea;
-    --me: #ff7aa8; --me-text: #2a0d18; --ai: #33252b; --ai-text: #f7e3ea; --sub: #c08ea1; --panel: #170f12; --text: #f7e3ea;
-    --line: #3a2a30; --field: #2a1d22; --accent: #ff8fb6; --accent-text: #2a0d18;
-    --chip: rgba(255, 143, 182, .16); --chip-text: #f2b6cb; --card: #241a1e;
-    --paper: #2a1f23; --paper-line: #3f2e35; --paper-text: #f5e2e9; --tabs: #170f12;
+    --bg: #1f1919; --bar: #231b1b; --bar-text: #f0dccd;
+    --me: #4a2b36; --me-text: #ffc6d6; --ai: #3a2e26; --ai-text: #ecd2bb; --sub: #b89a8c; --panel: #1a1414; --text: #f0e2da;
+    --line: #3d2f31; --field: #2a2022; --accent: #c99aab; --accent-text: #1a1414;
+    --chip: #33272a; --chip-text: #e3b3c0; --card: #261d1f;
+    --paper: #2a2122; --paper-line: #3f3133; --paper-text: #f0e2da; --tabs: #1a1414;
+    --me-line: #8a4f63; --ai-line: #6b5340; --name: #d6b79c; --heart: #f0a3ba;
   }
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -76,8 +78,8 @@ a { color: #0a84ff; }
 .pic { display: block; border-radius: 14px; object-fit: cover; background: var(--chip); -webkit-touch-callout: none; }
 .pic.land { width: 220px; aspect-ratio: 4 / 3; }
 .pic.port { width: 170px; aspect-ratio: 3 / 4; }
-.photo { width: 220px; aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 14px; text-align: center; background: linear-gradient(140deg, #ffe1ec, #fff4e8); color: #a0667c; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
-@media (prefers-color-scheme: dark) { .photo { background: linear-gradient(140deg, #3a2730, #3a3128); color: #e8c3d1; } }
+.photo { border: 1px solid var(--ai-line); width: 220px; aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 14px; text-align: center; background: linear-gradient(140deg, #fbe6ee, #fff8f3); color: #b77f94; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+@media (prefers-color-scheme: dark) { .photo { background: linear-gradient(140deg, #3a2730, #3a3128); color: #e3b3c0; } }
 .photo i { font-style: normal; font-size: 1.4em; opacity: .8; }
 .photo span { font-size: .86em; line-height: 1.4; }
 .chip { display: inline-block; padding: 3px 10px; border-radius: 12px; background: var(--chip); color: var(--chip-text); font-size: .72em; font-weight: 600; letter-spacing: .04em; -webkit-user-select: none; user-select: none; }
@@ -199,3 +201,31 @@ details summary { cursor: pointer; font-size: .88em; font-weight: 600; }
 .steps { display: flex; gap: 6px; margin: 0 0 22px; }
 .steps i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
 .steps i.on { background: var(--accent); }
+
+/* ---- 세가 테마 덧칠 ---- */
+#tabChat { background: linear-gradient(180deg, #fff8f3 0%, #fff1f3 30%, #fff1f4 70%, #fde9ef 100%); }
+@media (prefers-color-scheme: dark) { #tabChat { background: linear-gradient(180deg, #231b1b 0%, #221a1c 50%, #261b20 100%); } }
+.bar { border-bottom: 1px solid var(--line); }
+.who-t b { font-family: "Nanum Pen Script", cursive; font-size: 1.75em; font-weight: 400; line-height: 1; color: var(--name); }
+.who .av, .av { background-color: #d9afc0; }
+.bub { border: 1px solid var(--ai-line); border-radius: 18px 18px 18px 4px; box-shadow: 2px 2px 0 rgba(233, 169, 185, .25); padding: 9px 15px; line-height: 1.6; }
+.msg.me .bub { border-color: var(--me-line); border-radius: 18px 18px 4px 18px; }
+.msg.ai.first .bub.top { border-top-left-radius: 18px; }
+.msg.me.first .bub.top { border-top-right-radius: 18px; }
+.name { color: var(--name); letter-spacing: 2px; font-size: .74em; }
+.day span { letter-spacing: 2px; border: 1px solid var(--line); }
+.day span::before { content: "⋆｡˚ "; } .day span::after { content: " ˚｡⋆"; }
+.send { background: var(--heart); color: #fff; }
+.row-in textarea { border: 1px solid var(--line); }
+.fav { color: var(--heart); }
+.tabs button.on { color: var(--name); }
+.paper { font-family: "Gowun Batang", serif; border: 1px solid #ecd6d8; border-radius: 22px; background: linear-gradient(180deg, #fff8f3 0%, #fff1f3 25%, #fff1f4 65%, #fde9ef 100%); box-shadow: 0 6px 24px rgba(201, 150, 140, .18); }
+@media (prefers-color-scheme: dark) { .paper { background: var(--paper); border-color: var(--line); } }
+.paper .date { font-family: "Gowun Dodum", sans-serif; letter-spacing: 3px; color: var(--chip-text); }
+.paper .sign { font-family: "Nanum Pen Script", cursive; font-size: 1.6em; color: var(--name); }
+.rep { border: 1.5px solid var(--line); border-radius: 16px; background: var(--paper); }
+.rep.ai { border-left: 4px solid #d9a8bb; background: var(--chip); }
+.lcard { border: 1.5px solid var(--line); border-radius: 16px; background: var(--paper); }
+.lcard b { font-family: "Gowun Batang", serif; color: var(--name); }
+.sec > h3 { font-size: .78em; letter-spacing: 3px; color: var(--chip-text); }
+.note { border: 1.5px solid var(--line); border-left: 4px solid #d9a8bb; }
