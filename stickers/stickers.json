@@ -30,5 +30,25 @@
  {
   "id": "sega_cake",
   "label": "최고야, 축하해 (딸기 케이크)"
+ },
+ {
+  "id": "sega_drama",
+  "label": "드라마 말고 나 봐 (TV 앞에서 질투하는 고양이)",
+  "gacha": true
+ },
+ {
+  "id": "sega_nail",
+  "label": "반짝반짝 예쁘다 (딸기 + 글리터 매니큐어)",
+  "gacha": true
+ },
+ {
+  "id": "sega_book",
+  "label": "동화책 읽어 줄게 (고양이가 책을 펼침)",
+  "gacha": true
+ },
+ {
+  "id": "sega_candy",
+  "label": "캔디 키스 (딸기가 사탕을 건넴)",
+  "gacha": true
  }
 ]
