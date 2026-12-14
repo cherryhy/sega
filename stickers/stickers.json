@@ -50,5 +50,25 @@
   "id": "sega_candy",
   "label": "캔디 키스 (딸기가 사탕을 건넴)",
   "gacha": true
+ },
+ {
+  "id": "sega_milk",
+  "label": "딸기우유 원샷 (고양이가 딸기우유를 들고 있음)",
+  "gacha": true
+ },
+ {
+  "id": "sega_ribbon",
+  "label": "머리 묶어 줄게 (딸기가 리본을 들고 있음)",
+  "gacha": true
+ },
+ {
+  "id": "sega_camera",
+  "label": "찰칵, 몰래 찍음 (고양이가 카메라를 들고 있음)",
+  "gacha": true
+ },
+ {
+  "id": "sega_cupcake",
+  "label": "같이 먹자 (딸기 컵케이크를 건넴)",
+  "gacha": true
  }
 ]
