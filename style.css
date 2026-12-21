@@ -541,3 +541,4 @@ body.skinned .msg.me .bub .deco::before { right: auto; left: -1px; }
 #tabFeed.dark .empty { color: #9a8597; }
 
 .tl-lock { width: 1.05em; height: 1.05em; vertical-align: -0.15em; margin-left: 3px; fill: currentColor; }
+.tl-check { width: 1.15em; height: 1.15em; vertical-align: -0.2em; margin-left: 3px; }
