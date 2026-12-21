@@ -539,3 +539,5 @@ body.skinned .msg.me .bub .deco::before { right: auto; left: -1px; }
 #tabFeed.dark .tl-nm span, #tabFeed.dark .tl-act button, #tabFeed.dark .tl-wait { color: #9a8597; }
 #tabFeed.dark .tl-cms { border-color: #4a3a4c; }
 #tabFeed.dark .empty { color: #9a8597; }
+
+.tl-lock { width: 1.05em; height: 1.05em; vertical-align: -0.15em; margin-left: 3px; fill: currentColor; }
