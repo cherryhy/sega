@@ -552,3 +552,11 @@ body.skinned .msg.me .bub .deco::before { right: auto; left: -1px; }
 #tabFeed.dark .tl-rtby { color: #9a8597; }
 .tl-av.official { background-color: var(--chip); }
 .tl-av.secret.blank { filter: none; background: #cfd9de url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='15' r='7' fill='%23fff'/%3E%3Cpath d='M6 36c1-8 7-12 14-12s13 4 14 12z' fill='%23fff'/%3E%3C/svg%3E") center/cover; border-radius: 50%; }
+.tl-av.pic { background-size: cover; background-position: center; filter: none; }
+.tl-prof { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--line); background: var(--panel, #fff); }
+.tl-prof .tl-av { width: 48px; height: 48px; }
+.tl-pn { flex: 1; min-width: 0; font-size: .92em; display: flex; flex-direction: column; }
+.tl-pbtn { border: 1px solid var(--line); background: none; color: var(--text); border-radius: 14px; padding: 6px 10px; font: inherit; font-size: .76em; }
+#tabFeed.dark .tl-prof { background: #2a1f2c; border-color: #4a3a4c; color: #f3e6ee; }
+#tabFeed.dark .tl-pbtn { color: #f3e6ee; border-color: #4a3a4c; }
+#tabFeed.dark .tl-pn span { color: #9a8597; }
