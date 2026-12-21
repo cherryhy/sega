@@ -550,3 +550,5 @@ body.skinned .msg.me .bub .deco::before { right: auto; left: -1px; }
 .tl-quote .tl-tx { font-size: .88em; margin: 4px 0 0; }
 #tabFeed.dark .tl-quote { border-color: #4a3a4c; }
 #tabFeed.dark .tl-rtby { color: #9a8597; }
+.tl-av.official { background-color: var(--chip); }
+.tl-av.secret.blank { filter: none; background: #cfd9de url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='15' r='7' fill='%23fff'/%3E%3Cpath d='M6 36c1-8 7-12 14-12s13 4 14 12z' fill='%23fff'/%3E%3C/svg%3E") center/cover; border-radius: 50%; }
