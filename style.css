@@ -560,3 +560,8 @@ body.skinned .msg.me .bub .deco::before { right: auto; left: -1px; }
 #tabFeed.dark .tl-prof { background: #2a1f2c; border-color: #4a3a4c; color: #f3e6ee; }
 #tabFeed.dark .tl-pbtn { color: #f3e6ee; border-color: #4a3a4c; }
 #tabFeed.dark .tl-pn span { color: #9a8597; }
+
+/* ---------- SNS 앱 (sns.html): 타임라인만 */
+.sns .tabs { display: none; }
+.sns #tabFeed { padding-bottom: env(safe-area-inset-bottom); }
+a.btn { text-decoration: none; display: flex; align-items: center; justify-content: center; }
