@@ -542,3 +542,11 @@ body.skinned .msg.me .bub .deco::before { right: auto; left: -1px; }
 
 .tl-lock { width: 1.05em; height: 1.05em; vertical-align: -0.15em; margin-left: 3px; fill: currentColor; }
 .tl-check { width: 1.15em; height: 1.15em; vertical-align: -0.2em; margin-left: 3px; }
+.tl-post.has-rt { flex-wrap: wrap; }
+.tl-rtby { flex-basis: 100%; font-size: .76em; color: var(--sub); font-weight: 700; margin: -2px 0 2px 30px; }
+.tl-quote { margin: 4px 0 8px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 14px; }
+.tl-quote .tl-nm { display: flex; align-items: center; gap: 5px; }
+.tl-quote .tl-av { width: 20px; height: 20px; font-size: 11px; }
+.tl-quote .tl-tx { font-size: .88em; margin: 4px 0 0; }
+#tabFeed.dark .tl-quote { border-color: #4a3a4c; }
+#tabFeed.dark .tl-rtby { color: #9a8597; }
