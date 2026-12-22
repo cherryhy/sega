@@ -670,3 +670,8 @@ a.btn { text-decoration: none; display: flex; align-items: center; justify-conte
 #tabFeed:not(.on) .tl-fab { display: none; }
 #tlBody { padding-bottom: 90px; }
 #tabFeed.tab > .bar { background: var(--tw-bg); border-bottom: 0; }
+/* 답글 묶음: 묶음마다 구분선, 묶음 안에서만 세로줄 */
+#tabFeed .tl-post.tw { padding-bottom: 0; }
+#tabFeed .tw-grp { border-top: 1px solid var(--tw-line); margin: 0 -16px; padding: 10px 16px 0; }
+#tabFeed .tw-grp .tw-c { padding-top: 0; }
+#tabFeed .tl-more { margin-top: 0; padding-top: 10px; border-top: 1px solid var(--tw-line); margin-left: -16px; margin-right: -16px; padding-left: 68px; width: calc(100% + 32px); text-align: left; padding-bottom: 12px; }
