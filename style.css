@@ -696,3 +696,9 @@ a.btn { text-decoration: none; display: flex; align-items: center; justify-conte
 #tabFeed .tw-trhd .ico { font-size: 1.3em; color: var(--tw-text); background: none; border: 0; }
 #tlSR > .tw-grp { margin: 0; padding: 10px 16px 0; }
 #tlSR > .tw-grp:first-child { border-top: 0; }
+/* 글 상세 (글을 누르면) */
+#tabFeed .tw-dhd { border-bottom: 0; }
+#tabFeed .tl-post.tw { cursor: pointer; }
+#tabFeed .tl-post.detail { cursor: default; }
+#tabFeed .tl-post.detail > .tw-row:first-of-type .tl-tx { font-size: 1.15em; line-height: 1.45; }
+#tabFeed .tw-when { color: var(--tw-sub); font-size: .9em; padding: 4px 0 10px; border-bottom: 1px solid var(--tw-line); margin-bottom: 4px; }
