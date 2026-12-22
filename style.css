@@ -638,3 +638,35 @@ a.btn { text-decoration: none; display: flex; align-items: center; justify-conte
 .sns-sec .btn { margin-top: 12px; width: 100%; }
 #tabFeed > .bar, #tabFeed.dark > .bar { background: var(--tw-bg); }
 #tabFeed.dark .tl-tr { background: none; }
+
+/* ---- 트위터 스레드 모양 (답글이 줄로 이어짐) + 글쓰기 동그라미 버튼 */
+#tabFeed .tl-post.tw, #tabFeed.dark .tl-post.tw { display: block; padding: 12px 16px 4px; }
+#tabFeed .tw-row { display: flex; gap: 12px; }
+#tabFeed .tw-col { display: flex; flex-direction: column; align-items: center; flex: none; width: 40px; }
+#tabFeed .tw-line { flex: 1; width: 2px; min-height: 8px; margin: 4px 0 0; background: #cfd9de; border-radius: 2px; }
+#tabFeed.dark .tw-line { background: #333639; }
+#tabFeed .tw-row .tl-main { padding-bottom: 10px; }
+#tabFeed .tw-c { padding-top: 4px; }
+#tabFeed .tw-c .tl-av { width: 40px; height: 40px; }
+#tabFeed .tw-c .tl-tx { font-size: 1em; margin: 2px 0 8px; }
+#tabFeed .tw-to { font-size: .9em; color: var(--tw-sub); margin-top: 1px; }
+#tabFeed .tw-to b { color: var(--tw-blue); font-weight: 400; }
+#tabFeed .tl-act { display: flex; justify-content: space-between; max-width: 340px; gap: 0; margin: 2px 0 0 -6px; }
+#tabFeed .tl-act button, #tabFeed.dark .tl-act button { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 4px; padding: 6px; color: var(--tw-sub); font-size: .85em; filter: none; }
+#tabFeed .tl-act.sm { max-width: 220px; }
+#tabFeed .tl-act button.on, #tabFeed .tl-act .tw-off.on { color: var(--tw-pink); }
+#tabFeed .tw-off { opacity: .55; pointer-events: none; }
+#tabFeed .tw-i { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#tabFeed .tl-liked { display: flex; align-items: center; gap: 4px; font-size: .8em; color: var(--tw-sub); margin: 2px 0 4px; }
+#tabFeed .tl-liked .tw-i { width: 14px; height: 14px; color: var(--tw-pink); }
+#tabFeed .tl-rtby, #tabFeed.dark .tl-rtby { display: flex; align-items: center; gap: 6px; margin: 0 0 4px 22px; font-size: .82em; font-weight: 700; }
+#tabFeed .tl-rtby .tw-i { width: 15px; height: 15px; }
+#tabFeed .tl-more { display: block; margin: 0 0 10px 52px; color: var(--tw-blue); font-size: .9em; }
+#tabFeed .tl-wait { margin: 0 0 10px 52px; }
+.sns #tlWrite { display: none; }
+.tl-fab { position: fixed; right: 18px; bottom: calc(22px + env(safe-area-inset-bottom)); z-index: 40; width: 58px; height: 58px; border-radius: 50%; border: 0; background: #1d9bf0; box-shadow: 0 4px 14px rgba(29, 155, 240, .35), 0 2px 6px rgba(0, 0, 0, .15); display: grid; place-items: center; }
+.tl-fab svg { width: 26px; height: 26px; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; fill: none; }
+.tl-fab:active { transform: scale(.94); }
+#tabFeed:not(.on) .tl-fab { display: none; }
+#tlBody { padding-bottom: 90px; }
+#tabFeed.tab > .bar { background: var(--tw-bg); border-bottom: 0; }
