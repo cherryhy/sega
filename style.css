@@ -567,3 +567,5 @@ body.skinned .msg.me .bub .deco::before { right: auto; left: -1px; }
 a.btn { text-decoration: none; display: flex; align-items: center; justify-content: center; }
 .tl-at { color: #e0528a; font-weight: 600; }
 #tabFeed.dark .tl-at { color: #ff9cc4; }
+.tl-rep { background: none; border: 0; padding: 2px 0 0; font: inherit; font-size: .78em; color: #c493aa; cursor: pointer; }
+#tabFeed.dark .tl-rep { color: #9a8a93; }
