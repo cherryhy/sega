@@ -574,3 +574,16 @@ a.btn { text-decoration: none; display: flex; align-items: center; justify-conte
 .tl-tr { margin-top: 6px; padding: 8px 10px; border-radius: 10px; background: rgba(224, 82, 138, .07); font-size: .92em; line-height: 1.45; }
 .tl-tr b { font-size: .78em; opacity: .6; margin-right: 4px; }
 #tabFeed.dark .tl-tr { background: rgba(255, 255, 255, .06); }
+/* SNS 앱 설정 시트 */
+.sns-set { position: fixed; inset: 0; z-index: 60; background: rgba(40, 20, 30, .35); display: flex; align-items: flex-end; }
+.sns-card { width: 100%; background: #fffafc; border-radius: 20px 20px 0 0; padding: 14px 18px calc(22px + env(safe-area-inset-bottom)); max-height: 85vh; overflow: auto; }
+.sns-hd { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.sns-hd b { font-size: 1.1em; }
+.sns-sec { margin-top: 14px; }
+.sns-lab { font-size: .8em; opacity: .6; margin-bottom: 6px; }
+.sns-row { width: 100%; display: flex; justify-content: space-between; align-items: center; background: #fff; border: 1px solid #f1dbe4; border-radius: 12px; padding: 12px 14px; font: inherit; color: inherit; }
+.sns-row em { font-style: normal; font-size: .82em; opacity: .65; }
+.sns-av { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #f6e6ec; }
+.sns-av .tl-av { width: 40px; height: 40px; flex-shrink: 0; }
+.sns-nm { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.sns-nm span { font-size: .8em; opacity: .6; }
