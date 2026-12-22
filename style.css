@@ -675,3 +675,24 @@ a.btn { text-decoration: none; display: flex; align-items: center; justify-conte
 #tabFeed .tw-grp { border-top: 1px solid var(--tw-line); margin: 0 -16px; padding: 10px 16px 0; }
 #tabFeed .tw-grp .tw-c { padding-top: 0; }
 #tabFeed .tl-more { margin-top: 0; padding-top: 10px; border-top: 1px solid var(--tw-line); margin-left: -16px; margin-right: -16px; padding-left: 68px; width: calc(100% + 32px); text-align: left; padding-bottom: 12px; }
+
+/* ---- 🔍 검색 · 트렌드 */
+#tlSearchBtn.on { background: rgba(29, 155, 240, .12); border-radius: 50%; }
+#tabFeed .tw-search { display: flex; align-items: center; gap: 8px; margin: 10px 14px; padding: 0 14px; height: 42px; border-radius: 999px; background: #eff3f4; color: var(--tw-sub); }
+#tabFeed.dark .tw-search { background: #202327; }
+#tabFeed .tw-search input { flex: 1; border: 0; background: none; font: inherit; font-size: 1em; color: var(--tw-text); outline: none; min-width: 0; -webkit-appearance: none; }
+#tabFeed .tw-trends { margin: 4px 14px 14px; border: 1px solid var(--tw-line); border-radius: 16px; overflow: hidden; }
+#tabFeed .tw-trends h3 { margin: 0; padding: 12px 16px 6px; font-size: 1.2em; font-weight: 800; }
+#tabFeed .tw-tr { display: flex; flex-direction: column; align-items: flex-start; width: 100%; border: 0; background: none; padding: 11px 16px; text-align: left; font: inherit; color: var(--tw-text); cursor: pointer; }
+#tabFeed .tw-tr:active { background: var(--tw-hover); }
+#tabFeed .tw-tr span { font-size: .8em; color: var(--tw-sub); }
+#tabFeed .tw-tr b { font-size: 1em; font-weight: 700; margin-top: 2px; }
+#tabFeed .tw-tr em { font-style: normal; font-size: .78em; color: var(--tw-sub); margin-top: 2px; }
+#tabFeed .tw-tr.hot span { color: #f4212e; font-weight: 700; }
+#tabFeed .tw-trhd { display: flex; align-items: center; gap: 10px; padding: 6px 14px 10px; border-bottom: 1px solid var(--tw-line); }
+#tabFeed .tw-trhd > div { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+#tabFeed .tw-trhd b { font-size: 1.1em; font-weight: 800; }
+#tabFeed .tw-trhd span { font-size: .82em; color: var(--tw-sub); }
+#tabFeed .tw-trhd .ico { font-size: 1.3em; color: var(--tw-text); background: none; border: 0; }
+#tlSR > .tw-grp { margin: 0; padding: 10px 16px 0; }
+#tlSR > .tw-grp:first-child { border-top: 0; }
