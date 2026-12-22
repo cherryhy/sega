@@ -569,3 +569,8 @@ a.btn { text-decoration: none; display: flex; align-items: center; justify-conte
 #tabFeed.dark .tl-at { color: #ff9cc4; }
 .tl-rep { background: none; border: 0; padding: 2px 0 0; font: inherit; font-size: .78em; color: #c493aa; cursor: pointer; }
 #tabFeed.dark .tl-rep { color: #9a8a93; }
+.tl-trb { background: none; border: 0; padding: 4px 0 0; font: inherit; font-size: .8em; color: #c493aa; cursor: pointer; display: block; }
+#tabFeed.dark .tl-trb { color: #a996a2; }
+.tl-tr { margin-top: 6px; padding: 8px 10px; border-radius: 10px; background: rgba(224, 82, 138, .07); font-size: .92em; line-height: 1.45; }
+.tl-tr b { font-size: .78em; opacity: .6; margin-right: 4px; }
+#tabFeed.dark .tl-tr { background: rgba(255, 255, 255, .06); }
