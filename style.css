@@ -940,3 +940,9 @@ body.ph-on .tl-fab { display: none; }
 .pet-dex { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .pet-dex > div { background: #fff; border-radius: 16px; padding: 14px; text-align: center; } .pet-dex i { font-style: normal; font-size: 44px; display: block; } .pet-dex b { display: block; margin-top: 4px; } .pet-dex span { font-size: 12px; color: #a08070; }
 .pet-cel { text-align: center; } .pet-cel .pet-mon { margin: 10px auto; } .pet-cel b { font-size: 20px; display: block; } .pet-cel p { color: #8a6a5a; }
+.pet-mon .pet-art { width: 150px; height: 190px; display: block; }
+.pet-mon.baby .pet-art { width: 130px; height: 165px; }
+.pet-mon { font-size: 0; }
+.pet-dex i .pet-art { width: 80px; height: 100px; }
+.pet-cel .pet-art { width: 120px; height: 150px; }
+.pet-cel .pet-mon { display: flex; justify-content: center; }
