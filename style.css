@@ -826,3 +826,6 @@ body.ph-on .tl-fab { display: none; }
 .ph-app[data-app="shop"] .ph-back, .ph-app[data-app="shop"] .ph-act { color: #ff7a1a; }
 .ph-app[data-app="loc"] .ph-back, .ph-app[data-app="loc"] .ph-act { color: #ff4f8b; }
 .ph-app[data-app="vid"] .ph-back, .ph-app[data-app="vid"] .ph-act { color: #ff4f8b; }
+.ph-ic.busy .ph-sq { position: relative; }
+.ph-ic.busy .ph-sq::after { content: ''; position: absolute; top: -4px; right: -4px; width: 16px; height: 16px; border-radius: 50%; border: 2.5px solid #fff; border-top-color: transparent; animation: phspin .8s linear infinite; }
+.ph-ic.busy .ph-sq { overflow: visible; }
