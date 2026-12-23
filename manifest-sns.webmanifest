@@ -1,6 +1,6 @@
 {
-  "name": "세가 SNS",
-  "short_name": "SNS",
+  "name": "세가 폰",
+  "short_name": "세가 폰",
   "start_url": "./sns.html",
   "scope": "./",
   "display": "standalone",
