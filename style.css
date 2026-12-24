@@ -946,3 +946,7 @@ body.ph-on .tl-fab { display: none; }
 .pet-dex i .pet-art { width: 80px; height: 100px; }
 .pet-cel .pet-art { width: 120px; height: 150px; }
 .pet-cel .pet-mon { display: flex; justify-content: center; }
+.ph-dockpick { display: flex; flex-wrap: wrap; gap: 6px; }
+.ph-dockpick button { position: relative; border: 1px solid #ecd7e0; background: #fff; border-radius: 99px; padding: 7px 12px; font: inherit; font-size: 13.5px; color: #7a5a66; }
+.ph-dockpick button.on { background: #ff7aa8; border-color: #ff7aa8; color: #fff; font-weight: 600; padding-left: 28px; }
+.ph-dockpick em { position: absolute; left: 7px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; border-radius: 50%; background: #fff; color: #ff4f8b; font-style: normal; font-size: 11px; font-weight: 700; display: grid; place-items: center; }
