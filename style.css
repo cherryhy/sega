@@ -975,3 +975,16 @@ body.ph-on .tl-fab { display: none; }
 .sm-row u { left: 0; }
 .pet-acts button.done { opacity: .42; filter: grayscale(.8); box-shadow: none; background: #f3ece8; font-size: 11.5px; }
 .pet-acts button.done:active { transform: none; }
+/* 👥 친구 · 🤝 맞팔 */
+.tl-av.frd { background: linear-gradient(135deg,#b9e4ff,#7aa8ff); color: #fff; font-weight: 800; font-size: 16px; }
+.tw-fl { display: flex; gap: 12px; font-size: 13px; color: var(--tw-sub, #536471); margin-top: 3px; }
+.tw-fl b { color: var(--tw-text, #0f1419); font-weight: 700; margin-right: 2px; }
+.tw-mut { font-size: 12.5px; color: var(--tw-sub, #536471); margin-top: 2px; }
+#tabFeed .tl-prof.fr { padding: 10px 16px; }
+#tabFeed .tl-prof.fr .tl-av { width: 44px; height: 44px; }
+.sns-ck { display: flex; align-items: center; gap: 8px; font-size: .9em; padding: 7px 2px; }
+.sns-ck input { width: 18px; height: 18px; accent-color: #ff7aa8; }
+.sns-hint { font-size: .82em; color: #9a7f8a; margin: 0 0 8px; }
+.sns-sec textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: .88em; padding: 10px; border: 1px solid #ecd7e0; border-radius: 10px; background: #fff; color: inherit; resize: vertical; }
+.sns-fr { border-top: 1px solid #f6e6ec; margin-top: 10px; padding-top: 8px; }
+.sns-fr .sns-ed { border: 0; }
