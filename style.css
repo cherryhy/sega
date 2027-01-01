@@ -988,3 +988,5 @@ body.ph-on .tl-fab { display: none; }
 .sns-sec textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: .88em; padding: 10px; border: 1px solid #ecd7e0; border-radius: 10px; background: #fff; color: inherit; resize: vertical; }
 .sns-fr { border-top: 1px solid #f6e6ec; margin-top: 10px; padding-top: 8px; }
 .sns-fr .sns-ed { border: 0; }
+.btn.ghost { background: #fff; color: #e0608e; border: 1.5px dashed #f2b6cb; box-shadow: none; margin: 10px 0 8px; }
+.sns-fr textarea { margin-top: 6px; }
